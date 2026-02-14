@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+logs/*.log
+audio/*.mp3
+audio/*.wav
+data/game-state.json
+*.js.map
+*.d.ts
+!src/**/*.d.ts
